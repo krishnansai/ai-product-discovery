@@ -1,0 +1,296 @@
+{
+  "conditions": {
+    "profiles": 20,
+    "queries": 22,
+    "labeled_relevant_queries": 20,
+    "labeled_no_match_queries": 2,
+    "machine": "local dev host",
+    "mode": "single-threaded in-process function, in-memory synthetic profiles",
+    "warmup": 0
+  },
+  "precision_at_5": 1.0,
+  "relevant_query_recall_at_5": 1.0,
+  "no_match_correct": true,
+  "latency_ms": {
+    "median": 0.5312,
+    "p95": 0.5809,
+    "max": 0.811
+  },
+  "queries": [
+    {
+      "query": "help with kubernetes inventory workflow cluster",
+      "expected_slug": "demo-1",
+      "top5": [
+        "demo-1",
+        "demo-6",
+        "demo-11",
+        "demo-16",
+        "demo-2"
+      ],
+      "hit_at_5": true,
+      "returned": 20
+    },
+    {
+      "query": "help with ai-security inventory workflow policy",
+      "expected_slug": "demo-2",
+      "top5": [
+        "demo-2",
+        "demo-7",
+        "demo-12",
+        "demo-17",
+        "demo-4"
+      ],
+      "hit_at_5": true,
+      "returned": 20
+    },
+    {
+      "query": "help with observability inventory workflow trace",
+      "expected_slug": "demo-3",
+      "top5": [
+        "demo-3",
+        "demo-8",
+        "demo-13",
+        "demo-18",
+        "demo-1"
+      ],
+      "hit_at_5": true,
+      "returned": 20
+    },
+    {
+      "query": "help with model-infrastructure inventory workflow vector",
+      "expected_slug": "demo-4",
+      "top5": [
+        "demo-4",
+        "demo-9",
+        "demo-14",
+        "demo-19",
+        "demo-2"
+      ],
+      "hit_at_5": true,
+      "returned": 20
+    },
+    {
+      "query": "help with devops inventory workflow model",
+      "expected_slug": "demo-5",
+      "top5": [
+        "demo-5",
+        "demo-2",
+        "demo-4",
+        "demo-7",
+        "demo-9"
+      ],
+      "hit_at_5": true,
+      "returned": 20
+    },
+    {
+      "query": "help with kubernetes inventory workflow secret",
+      "expected_slug": "demo-6",
+      "top5": [
+        "demo-6",
+        "demo-1",
+        "demo-11",
+        "demo-16",
+        "demo-2"
+      ],
+      "hit_at_5": true,
+      "returned": 20
+    },
+    {
+      "query": "help with ai-security inventory workflow deploy",
+      "expected_slug": "demo-7",
+      "top5": [
+        "demo-7",
+        "demo-2",
+        "demo-12",
+        "demo-17",
+        "demo-4"
+      ],
+      "hit_at_5": true,
+      "returned": 20
+    },
+    {
+      "query": "help with observability inventory workflow prompt",
+      "expected_slug": "demo-8",
+      "top5": [
+        "demo-8",
+        "demo-3",
+        "demo-13",
+        "demo-18",
+        "demo-1"
+      ],
+      "hit_at_5": true,
+      "returned": 20
+    },
+    {
+      "query": "help with model-infrastructure inventory workflow queue",
+      "expected_slug": "demo-9",
+      "top5": [
+        "demo-9",
+        "demo-4",
+        "demo-14",
+        "demo-19",
+        "demo-2"
+      ],
+      "hit_at_5": true,
+      "returned": 20
+    },
+    {
+      "query": "help with devops inventory workflow runtime",
+      "expected_slug": "demo-10",
+      "top5": [
+        "demo-10",
+        "demo-5",
+        "demo-15",
+        "demo-20",
+        "demo-1"
+      ],
+      "hit_at_5": true,
+      "returned": 20
+    },
+    {
+      "query": "help with kubernetes inventory workflow cloud",
+      "expected_slug": "demo-11",
+      "top5": [
+        "demo-11",
+        "demo-1",
+        "demo-6",
+        "demo-16",
+        "demo-4"
+      ],
+      "hit_at_5": true,
+      "returned": 20
+    },
+    {
+      "query": "help with ai-security inventory workflow drift",
+      "expected_slug": "demo-12",
+      "top5": [
+        "demo-12",
+        "demo-2",
+        "demo-7",
+        "demo-17",
+        "demo-4"
+      ],
+      "hit_at_5": true,
+      "returned": 20
+    },
+    {
+      "query": "help with observability inventory workflow token",
+      "expected_slug": "demo-13",
+      "top5": [
+        "demo-13",
+        "demo-3",
+        "demo-8",
+        "demo-18",
+        "demo-1"
+      ],
+      "hit_at_5": true,
+      "returned": 20
+    },
+    {
+      "query": "help with model-infrastructure inventory workflow build",
+      "expected_slug": "demo-14",
+      "top5": [
+        "demo-14",
+        "demo-4",
+        "demo-9",
+        "demo-19",
+        "demo-2"
+      ],
+      "hit_at_5": true,
+      "returned": 20
+    },
+    {
+      "query": "help with devops inventory workflow mesh",
+      "expected_slug": "demo-15",
+      "top5": [
+        "demo-15",
+        "demo-5",
+        "demo-10",
+        "demo-20",
+        "demo-1"
+      ],
+      "hit_at_5": true,
+      "returned": 20
+    },
+    {
+      "query": "help with kubernetes inventory workflow inference",
+      "expected_slug": "demo-16",
+      "top5": [
+        "demo-16",
+        "demo-1",
+        "demo-6",
+        "demo-11",
+        "demo-2"
+      ],
+      "hit_at_5": true,
+      "returned": 20
+    },
+    {
+      "query": "help with ai-security inventory workflow audit",
+      "expected_slug": "demo-17",
+      "top5": [
+        "demo-17",
+        "demo-2",
+        "demo-7",
+        "demo-12",
+        "demo-4"
+      ],
+      "hit_at_5": true,
+      "returned": 20
+    },
+    {
+      "query": "help with observability inventory workflow cost",
+      "expected_slug": "demo-18",
+      "top5": [
+        "demo-18",
+        "demo-3",
+        "demo-8",
+        "demo-13",
+        "demo-1"
+      ],
+      "hit_at_5": true,
+      "returned": 20
+    },
+    {
+      "query": "help with model-infrastructure inventory workflow schema",
+      "expected_slug": "demo-19",
+      "top5": [
+        "demo-19",
+        "demo-4",
+        "demo-9",
+        "demo-14",
+        "demo-2"
+      ],
+      "hit_at_5": true,
+      "returned": 20
+    },
+    {
+      "query": "help with devops inventory workflow release",
+      "expected_slug": "demo-20",
+      "top5": [
+        "demo-20",
+        "demo-5",
+        "demo-10",
+        "demo-15",
+        "demo-1"
+      ],
+      "hit_at_5": true,
+      "returned": 20
+    },
+    {
+      "query": "quantum knitting for dolphins",
+      "expected_slug": null,
+      "top5": [],
+      "hit_at_5": true,
+      "returned": 0
+    },
+    {
+      "query": "interplanetary banana orchestration",
+      "expected_slug": null,
+      "top5": [],
+      "hit_at_5": true,
+      "returned": 0
+    }
+  ],
+  "limitations": "Expected labels are authored synthetic associations, not user intent judgments. Search returns lexical matches without a score threshold; precision@5 uses whether the expected synthetic slug appears in top five. No product quality or demand conclusions."
+}
